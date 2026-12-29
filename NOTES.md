@@ -23,6 +23,15 @@
 - AP = 0.0005 > 0, so risk averse. Also u(EV) = 32.316 > EU = 32.198.
 - Riskier stock -> bigger RP. That's why forecasting volatility matters.
 - How I'd explain it: The investor is risk averse, so they prefer a guaranteed amount instead of holding Tesla, even though Tesla's average outcome is higher. The $7.63 gap is the risk premium. It's like the price of insurance against Tesla's volatility.
+
+
+## Step 5: Volatility clustering (05_clustering.R, Time Series)
+- Squared returns measure the size of each move (direction removed).
+- Ljung-Box on returns: p = 0.91, no pattern.
+- Ljung-Box on squared returns: p < 2.2e-16, very strong pattern.
+- Reminder: a tiny p-value means strong evidence of a pattern.
+- How I'd explain it: The Ljung-Box test found no pattern in returns, so I can't predict direction. But it found a strong pattern in squared returns, meaning big moves tend to follow big moves. That's volatility clustering, and it's why volatility can be forecasted.
+
 ## Terms
 - EV: expected value, the probability-weighted average outcome
 - Var: variance, how spread out outcomes are
